@@ -1,1 +1,20 @@
 /* Add CSS Styling */
+
+.odd{
+    background-color: pink;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.odd#three{
+    font-size: 14px;
+}
+.odd#one{
+    font-size:12px;
+}
+#two{
+    font-size:18px;
+    color:blue;
+}
+#four{
+    font-weight: bold;
+    background-color: lightgreen;
+}
