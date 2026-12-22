@@ -4,7 +4,7 @@ body {
 }
 
 .card {
-  width: 400px;
+  width: 800px;
   background: white;
   margin: 16px auto;
 }
@@ -17,4 +17,33 @@ body {
 
 button {
   background: white;
+}
+
+
+.card{
+  padding: 12px;
+}
+
+.title{
+  padding:12px;
+}
+
+.content{
+  margin-bottom: 12px;
+  padding: 16px;
+  font-size:32px;
+}
+
+.button-container{
+  padding:12px;
+  text-align: center;
+  font-size: 32px;
+}
+
+button{
+  padding:12px;
+  padding-left: 32px;
+  padding-right: 32px;
+  font-size: 32px;
+  border: 2px solid black;
 }
