@@ -1,4 +1,5 @@
 body {
+  background-color: rgb(16, 14, 14);
   max-width: 600px;
   margin: 0 auto;
 }
@@ -25,4 +26,16 @@ body {
   /* CHANGE ME */
   padding: 0px;
   margin-left: 0px;
+}
+
+.one, .three{
+  padding:32px;
+}
+
+.one{
+  margin:12px;
+}
+.three{
+  margin-top:48px;
+  margin-left: auto;
 }
