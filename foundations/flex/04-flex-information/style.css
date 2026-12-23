@@ -25,33 +25,21 @@ img {
   background: #eee;
 }
 
-/*  */
+/* Attempt without changing HTML*/
+body{
+  text-align: center;
+}
 
 .title{
-  display: flex;
-  justify-content: center;
-  align-items: center;
   margin-bottom: 32px;
 }
 
 section{
   display: flex;
   justify-content: center;
-  align-items: center;
-  gap: 52px;
-
+  gap:52px;
 }
 
 .container{
-  display: flex;
-  justify-content: center;
-  flex-direction: column;
-  align-items: center;
+  max-width:200px;
 }
-
-.text{
-  width:200px;
-  text-align: center;
-  text-wrap: wrap;
-} 
- 
