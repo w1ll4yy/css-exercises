@@ -13,3 +13,10 @@
   width: 80px;
   height: 80px;
 }
+
+/* MY SOLUTION */
+.container{
+  display:flex;
+  justify-content: center;
+  align-items: center;
+}
