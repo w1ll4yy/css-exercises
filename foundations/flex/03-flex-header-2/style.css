@@ -50,25 +50,28 @@ ul {
 
 /*  */
 
-.header{
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 16px;
-  padding:8px;
-}
-
-.left,.right{
+.header, ul, .right, .left{
   display: flex;
   justify-content: center;
   align-items: center;
-  gap: 16px;
+}
 
+.right{
+  margin-left: auto;
 }
 
 ul{
-  margin:0;
+  gap:16px;
   padding:0;
-  display:flex;
+  margin:0;
+
+}
+
+.header{
+  justify-content: space-between;
+  padding:8px;
+}
+
+.left, .right{
   gap:16px;
 }
