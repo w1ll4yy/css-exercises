@@ -24,3 +24,51 @@ input {
   padding: 8px 24px;
   width: 400px;
 }
+
+
+/* MY SOLUTION */
+.header, .footer{
+  display: flex;
+  justify-content: space-between;
+  padding:12px;
+}
+
+.left-links, .right-links{
+  display: flex;
+  list-style: none;
+  margin:0;
+  padding: 0;
+  gap:12px;
+  
+}
+
+a{
+  text-decoration: none;
+  color: rgb(54, 54, 54);
+}
+
+.content{
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap:12px;
+}
+.buttons{
+  display: flex;
+  gap:12px;
+}
+
+button{
+  padding:12px;
+}
+
+.footer{
+  background-color: #eeeeee;
+}
+
+body{
+  display: flex;
+  flex-direction: column;
+}
